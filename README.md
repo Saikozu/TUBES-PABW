@@ -1,3 +1,23 @@
+================================================================
+## PERUBAHAN
+- halaman laporan saya hanya bisa melihat laporan nya sendiri sebelumnya bisa melihat semua laporan
+- halaman laporan input nama dan input email di hilangkan jadinya otomatis terisi dari akun user
+
+## TO DO
+- halaman Admin
+- post berita dari admin
+- status laporan
+- terus gatau apa lagi
+
+
+
+
+
+
+
+
+
+================================================================
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
