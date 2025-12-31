@@ -51,9 +51,18 @@ class AuthController extends Controller
             'password' => 'required',
         ]);
 
+        // if (Auth::attempt($credentials)) {
+        //     $request->session()->regenerate();
+        //     return redirect('/home');
+        // }
         if (Auth::attempt($credentials)) {
             $request->session()->regenerate();
-            return redirect('/home');
+
+        if (auth()->user()->role === 'admin') {
+            return redirect('/admin/laporan');
+        }
+
+        return redirect('/home');
         }
 
         return back()->withErrors([

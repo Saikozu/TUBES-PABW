@@ -19,6 +19,8 @@ class BuatLaporanController extends Controller
             'notelp' => 'required|string|max:50',
             'date' => 'required|date',
             'time' => 'required',
+            'polres' => 'required|string|max:100',
+            'alamat' => 'required|string',
             'foto' => 'nullable|file|mimes:jpg,jpeg,png,gif,mp4,mov,avi|max:10240',
             'deskripsi' => 'required|string',
         ]);
@@ -35,6 +37,8 @@ class BuatLaporanController extends Controller
             'notelp' => $validated['notelp'],
             'date' => $validated['date'],
             'time' => $validated['time'],
+            'polres' => $validated['polres'],
+            'alamat' => $validated['alamat'],
             'foto' => $path,
             'deskripsi' => $validated['deskripsi'],
         ]);

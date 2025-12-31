@@ -16,6 +16,8 @@ class BuatLaporan extends Model
         'notelp',
         'date',
         'time',
+        'polres',
+        'alamat',
         'foto',
         'deskripsi',
     ];

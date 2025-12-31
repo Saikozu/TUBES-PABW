@@ -15,6 +15,7 @@ class User extends Authenticatable
         'name',
         'email',
         'password',
+        'role',
     ];
 
     protected $hidden = [
@@ -34,5 +35,15 @@ class User extends Authenticatable
     public function laporans()
     {
         return $this->hasMany(BuatLaporan::class, 'user_id');
+    }
+
+    public function beritaComments()
+    {
+        return $this->hasMany(BeritaComment::class, 'user_id');
+    }
+
+    public function beritaLikes()
+    {
+        return $this->hasMany(BeritaLike::class, 'user_id');
     }
 }

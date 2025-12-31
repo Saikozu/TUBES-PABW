@@ -1,13 +1,15 @@
 ================================================================
 ## PERUBAHAN
-- halaman laporan saya hanya bisa melihat laporan nya sendiri sebelumnya bisa melihat semua laporan
-- halaman laporan input nama dan input email di hilangkan jadinya otomatis terisi dari akun user
-
+- yang kemarin
 ## TO DO
-- halaman Admin
-- post berita dari admin
-- status laporan
-- terus gatau apa lagi
+- Tampilan UI di Perbagus Semua Halaman
+- Tampilan login masi template larave dan tombol register blm ada
+- Tampilan Card laporan saya di rapihkan
+- Sidebar harus konsisten
+- API
+- Setiap Foto kalo di klik harus muncul pop up
+- Setiap row ketika di klik muncul detail laporan di admin sama di laporan saya
+- buat akun masing masing tiap polsek
 
 
 
